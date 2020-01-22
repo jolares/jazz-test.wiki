@@ -43,12 +43,5 @@ To get started, you can open your Node application and install jazz:
   npm install jazz-test --save-dev
   ```
 
-To scaffold the project with the Nest CLI, run the following commands. This will create a new project directory, and populate the directory with the initial core Nest files and supporting modules, creating a conventional base structure for your project. Creating a new project with the Nest CLI is recommended for first-time users. We'll continue with this approach in First Steps.
-
-
-$ npm i -g @nestjs/cli
-$ nest new project-name
-
-
 
 
