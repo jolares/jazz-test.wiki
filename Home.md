@@ -1,6 +1,6 @@
 ## Introduction
 
-Jazz is a JavaScript testing library for writing efficient, maintainable, and practical tests. 
+Jazz is a JavaScript testing library for writing efficient, maintainable, and practical tests.
 
 Under the hood, Jazz uses Jest, in-house tools, and other vetted testing libraries to guarantee that you won't need to search for a gazillion of libraries to compliment your project's testing efforts, while providing a domain specific language that maximizes developer experience and promotes best practices.
 
@@ -15,33 +15,16 @@ Under the hood, Jazz uses Jest, in-house tools, and other vetted testing librari
 * Separation of concerns and responsibilities are key to accomplish all of the above.
 * `expect(testing).toBe("fun");` should pass.
 
-
-Introduction
-Philosophy
-Installation
-Stay in touch
-ads via Carbon
-Grow customer love with our Marketing CRM.
-ADS VIA CARBON
-Introduction
-Nest (NestJS) is a framework for building efficient, scalable Node.js server-side applications. It uses progressive JavaScript, is built with and fully supports TypeScript (yet still enables developers to code in pure JavaScript) and combines elements of OOP (Object Oriented Programming), FP (Functional Programming), and FRP (Functional Reactive Programming).
-
-Under the hood, Nest makes use of robust HTTP Server frameworks like Express (the default) and optionally can be configured to use Fastify as well!
-
-Nest provides a level of abstraction above these common Node.js frameworks (Express/Fastify), but also exposes their APIs directly to the developer. This allows developers the freedom to use the myriad of third-party modules which are available for the underlying platform.
-
-Philosophy#
-In recent years, thanks to Node.js, JavaScript has become the “lingua franca” of the web for both front and backend applications. This has given rise to awesome projects like Angular, React and Vue, which improve developer productivity and enable the creation of fast, testable, and extensible frontend applications. However, while plenty of superb libraries, helpers, and tools exist for Node (and server-side JavaScript), none of them effectively solve the main problem of - Architecture.
-
-Nest provides an out-of-the-box application architecture which allows developers and teams to create highly testable, scalable, loosely coupled, and easily maintainable applications.
-
-## Installation
+## Getting Started
 
 To get started, you can open your Node application and install jazz:
   ```
   cd your-node-app/`
   npm install jazz-test --save-dev
   ```
+
+## Creating Test suites
+## Stubbing classes
 
 
 
